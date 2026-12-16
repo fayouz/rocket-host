@@ -27,6 +27,15 @@
 interface Entry { date: string; title: string; icon: string; points: string[] }
 const entries: Entry[] = [
   {
+    date: '16 déc. 2026',
+    title: 'Connexion unique et page de connexion réparée',
+    icon: 'i-lucide-log-in',
+    points: [
+      'La page de connexion affiche de nouveau ses textes (les traductions étaient bloquées avant la connexion)',
+      'Connexion possible avec le compte unique Loussa ; le mot de passe de l’Espace Loussa reste accepté',
+    ],
+  },
+  {
     date: '16 nov. 2026',
     title: 'Français et anglais, traduction des messages voyageurs',
     icon: 'i-lucide-languages',
