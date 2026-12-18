@@ -86,9 +86,9 @@ Les comptes se gèrent ensuite dans **Réglages > Utilisateurs** (invitations pa
 
 ## Images Docker
 
-Image unique (Nuxt/Nitro) `ghcr.io/fayouz/rocket-host`, publiee par la CI (`.github/workflows/ci.yml`, workflow reutilisable `docker-images.yml` de rocket-core) **uniquement** sur tag `vX.Y.Z` et lancement manuel (Actions → CI → Run workflow).
+Image unique (Nuxt/Nitro) `ghcr.io/loussatech/rocket-host`, publiee par la CI (`.github/workflows/ci.yml`, workflow reutilisable `docker-images.yml` de rocket-core) **uniquement** sur tag `vX.Y.Z` et lancement manuel (Actions → CI → Run workflow).
 
 - Tags : `vX.Y.Z`, `X.Y.Z`, `X.Y`, `latest` (dernier tag) et `sha-<commit>` ; multi-arch `linux/amd64` + `linux/arm64` (serveur Oracle ARM compris) ; labels OCI, SBOM et provenance.
 - PR et branches : build `linux/amd64` de validation, jamais pousse.
 - Image **privee** (depot prive, visibilite par defaut a garder). Plan GitHub Free : 500 Mo de stockage et 1 Go/mois de transfert pour les paquets prives ; supprimer les anciennes versions `sha-…`. Pour tirer l'image : `docker login ghcr.io` avec un jeton `read:packages`.
-- Exemple : `compose.prod.yaml` (l'appli seule, labels Traefik en commentaire) ; dans `docker-compose.yml`, remplacer `build: .` par `image: ghcr.io/fayouz/rocket-host:vX.Y.Z` pour ne plus construire sur le serveur.
+- Exemple : `compose.prod.yaml` (l'appli seule, labels Traefik en commentaire) ; dans `docker-compose.yml`, remplacer `build: .` par `image: ghcr.io/loussatech/rocket-host:vX.Y.Z` pour ne plus construire sur le serveur.

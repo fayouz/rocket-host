@@ -6,7 +6,7 @@ RUN npm ci
 COPY . .
 RUN npm run build
 
-# --- execution (cible "prod", publiee par la CI : ghcr.io/fayouz/rocket-host)
+# --- execution (cible "prod", publiee par la CI : ghcr.io/loussatech/rocket-host)
 FROM node:24-slim AS prod
 WORKDIR /app
 ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000 TZ=Europe/Paris

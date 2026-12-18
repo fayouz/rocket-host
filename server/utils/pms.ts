@@ -1,4 +1,4 @@
-// Client pour l'API Loussa Réservations (fayouz/rocket-pms), optionnel : actif seulement si PMS_API_URL est renseigne (Reglages > Connexions).
+// Client pour l'API Loussa Réservations (loussatech/rocket-pms), optionnel : actif seulement si PMS_API_URL est renseigne (Reglages > Connexions).
 // Tant qu'il est absent, l'appli fonctionne exactement comme avant (Lodgify + Nuki en direct, voir lodgify.ts et nuki.ts).
 // Authentification : jeton d'application Loussa Core ("Authorization: Bearer rpm_..."), cree dans Loussa Réservations > Applications.
 //

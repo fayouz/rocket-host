@@ -23,9 +23,9 @@ jobs:
     permissions:
       contents: read
       packages: write
-    # TODO: epingler sur le prochain tag de rocket-core une fois fayouz/rocket-core#6 (docker-images.yml) publie.
-    uses: fayouz/rocket-core/.github/workflows/docker-images.yml@v0.3.1
+    # TODO: epingler sur le prochain tag de rocket-core une fois loussatech/rocket-core#6 (docker-images.yml) publie.
+    uses: loussatech/rocket-core/.github/workflows/docker-images.yml@v0.3.1
     with:
-      images: '[{"component": "app", "context": ".", "image": "ghcr.io/fayouz/rocket-host"}]'
+      images: '[{"component": "app", "context": ".", "image": "ghcr.io/loussatech/rocket-host"}]'
       # Les tests de fumee api/front des briques ne s'appliquent pas a l'image Nitro unique.
       smoke: false
