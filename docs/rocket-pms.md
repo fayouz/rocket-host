@@ -1,6 +1,6 @@
 # Client Rocket PMS
 
-Rocket Host peut devenir client de l'API de **Rocket PMS** (`fayouz/rocket-pms`, brique privée du Middleware Rocket qui
+Rocket Host peut devenir client de l'API de **Rocket PMS** (`loussatech/rocket-pms`, brique privée du Middleware Rocket qui
 gère les logements, réservations Lodgify, serrures Nuki, domotique et documents). Ce chantier est **désactivé par défaut** :
 tant que `.env` ne contient pas `PMS_API_URL`, rien ne change (Lodgify et Nuki restent appelés en direct, comme avant).
 
